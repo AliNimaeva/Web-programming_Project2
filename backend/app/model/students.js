@@ -1,3 +1,4 @@
+// app/model/students.js
 module.exports = function (sequelize, DataTypes) {
     return sequelize.define('students', {
         id: {
@@ -14,9 +15,17 @@ module.exports = function (sequelize, DataTypes) {
                 key: 'id'
             }
         },
-        fio: {
-            type: DataTypes.STRING(100),
+        last_name: {
+            type: DataTypes.STRING(50),
             allowNull: false
+        },
+        first_name: {
+            type: DataTypes.STRING(50),
+            allowNull: false
+        },
+        middle_name: {
+            type: DataTypes.STRING(50),
+            allowNull: true
         },
         group_id: {
             type: DataTypes.INTEGER,
@@ -33,6 +42,6 @@ module.exports = function (sequelize, DataTypes) {
         }
     }, {
         timestamps: true,
-        underscored: false
+        underscored: false,
     });
 };
