@@ -1,0 +1,2 @@
+//Обновление моделей
+sequelize-auto -h 172.24.208.1 -d attestation_book -u root -p 3306 --dialect mysql -o "./models"
