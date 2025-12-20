@@ -38,8 +38,8 @@ class ListDisciplines extends React.Component {
         }
         return (
             <div>
+                {list.length ? list : "Подождите, идёт загрузка данных"}<p />
                 <Link to={`/addDiscipline`}>Добавить дисциплину </Link>
-                {list.length ? list : "Подождите, идёт загрузка данных"}
             </div>
         )
     }

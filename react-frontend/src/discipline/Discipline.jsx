@@ -1,17 +1,14 @@
 import React from 'react';
 
 class Discipline extends React.Component {
-    render() {
-        return (
-            this.props.children
-                ?
-                <div id={this.props.id} style={this.props.style ? this.props.style : { color: "blue" }}>
-                    <div>{this.props.content}</div>
-                    <div>{this.props.children}</div>
-                </div>
-                : null
-        )
-    }
+  render() {
+    return React.createElement("div", {
+            id: this.props.id,
+            style: this.props.style, 
+        },
+        this.props.content
+    );
+  }
 }
 
 export default Discipline;
